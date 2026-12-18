@@ -1,0 +1,24 @@
+
+*{box-sizing:border-box}
+body{margin:0;color:#1b1b1b;background:white;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{max-width:610px;margin:auto;padding:max(32px,env(safe-area-inset-top)) max(16px,min(5vw,32px),env(safe-area-inset-right)) max(44px,env(safe-area-inset-bottom)) max(16px,min(5vw,32px),env(safe-area-inset-left))}
+h1,h2,p{margin:0}
+h1{font-size:27px;line-height:1.12;letter-spacing:-.035em;margin:24px 0 6px}
+p{color:#505050;font-size:15px;max-width:45ch}
+h2{font-size:17px;line-height:1.25;letter-spacing:-.015em;margin-bottom:6px}
+.still{display:block;flex:none;width:var(--size);height:var(--size);background:url(kit-products.png) no-repeat;background-size:300% 200%;print-color-adjust:exact}
+section{break-inside:avoid}
+div{display:flex;flex-wrap:wrap;gap:2px 14px}
+a{display:inline-flex;gap:6px;align-items:center;min-height:26px;color:#383838;font-size:15px;text-decoration:none;line-height:1.35}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+i{flex:none;text-align:center;font:normal 18px/1 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;width:20px}
+img{display:block;width:19px;height:19px;object-fit:contain}
+@media(max-width:370px){a{font-size:14px}div{column-gap:10px}}
+section{display:flex;gap:14px;align-items:center;padding:21px 0;--size:clamp(48px,15vw,74px)}
+section+section{border-top:1px solid #e6e6e6}
+article{flex:1}
+body.watching { background: black; }
+video { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+[hidden] { display: none !important; }
+main:focus { outline: none; }
+button { display: block; margin: 12px auto 0; padding: 12px 18px; background: transparent; color: inherit; font: inherit; border: none; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
